@@ -1,139 +1,148 @@
+<!--
+  SAMPLE ONLY — not live. Original profile README for github.com/MeNitinsethi.
+  To publish later (after approval): create a public repo named exactly
+  "MeNitinsethi", put this file as README.md and banner.svg beside it.
+  Palette matches unwrappingai.in: dark purple, cyan to violet.
+-->
+
 <div align="center">
 
-<img src="./cards/hero.svg" width="100%" alt="Nitin Sethi — AI and Analytics Leader"/>
+<img src="banner.svg" alt="Nitin Sethi — Unwrapping AI" width="100%"/>
 
-<a href="https://www.linkedin.com/in/n-sethi/"><img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/MeNitinsethi"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://github.com/MeNitinsethi/Zero-to-transformer"><img src="https://img.shields.io/badge/Unwrapping_AI-Learn%20by%20building-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Unwrapping AI"/></a>
+### AI Manager · GenAI Builder · Teacher
 
-**AI & Analytics Leader ·Mentor· Machine Learning · Generative AI · Data Science**
+**I build production AI by day and teach it by building in public.**
+Every repository here opens with a runnable notebook — summary first,
+every code snippet explained, charts and numbers included.
 
-*Riyadh, Saudi Arabia*
+[![Website](https://img.shields.io/badge/unwrappingai.in-2b1055?style=for-the-badge&logo=googlechrome&logoColor=white)](https://unwrappingai.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/n-sethi)
+[![Instagram](https://img.shields.io/badge/%40unwrapping__ai-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/unwrapping_ai)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Unwrapping_AI)
 
 </div>
 
-## About me
+---
 
-I am an Artificial Intelligence and Analytics leader with **18 years of experience across machine learning, artificial intelligence, data science and data analytics**. My work focuses on turning complex data into practical products, predictive systems and decision intelligence that help organisations make better decisions.
+## Start here — pick your path
 
-I bring over **10+ years of experience in teaching, mentoring and training students and working professionals** across Machine Learning, Artificial Intelligence, Data Science, Neural Networks, Deep Learning, Data Analytics and Data Visualisation. Through my association with **Great Learning**, I have mentored learners from leading global universities and academic programmes, including **MIT, UT Austin, Johns Hopkins University, Walsh and the University of Arizona**, among others. My teaching expertise spans hands-on implementation using **Python, R, SQL, Excel, VBA, Power BI, n8n, RapidMiner, KNIME and Databricks**, along with a wide range of Python libraries and machine learning frameworks. I focus on bridging theoretical concepts with practical industry applications, helping learners build real-world skills in AI, analytics, automation and intelligent systems.
+| Path | What you get | First click |
+|---|---|---|
+| **GenAI Zero to Hero** | 10 modules, 150 lessons: Python to evals and guardrails | [course-01-python-backend](https://github.com/MeNitinsethi/course-01-python-backend) |
+| **RAG, step by step** | 10 steps: parsing, chunking, vector search, access control, grounded answers | [rag-01-python-backend-for-rag](https://github.com/MeNitinsethi/rag-01-python-backend-for-rag) |
+| **Build real projects** | Credit risk, payments ledger, resume analyzer, support agent, LLM evals | [credit-risk-model](https://github.com/MeNitinsethi/credit-risk-model) |
+| **Space data science** | Kepler light curves, Mars images, jet engines, solar activity | [nasa-kepler-light-curves](https://github.com/MeNitinsethi/nasa-kepler-light-curves) |
 
-I have worked across consulting, mining and financial services, including **McKinsey & Company** and **Rio Tinto**, leading analytics and machine-learning initiatives, building cross-functional teams, and translating business challenges into measurable technology solutions. My experience spans enterprise AI transformation, predictive modelling, deep learning, NLP, workforce and customer analytics, data engineering, and executive decision support.
+> New to all of this? Open any repo, click `notebook.ipynb`, press **Run All**.
+> The notebook explains itself as it runs.
 
-I am currently pursuing a **Doctorate in Artificial Intelligence at the Swiss School of Business and Management (SSBM), Geneva**. I also completed an AI and Machine Learning programme at **IIT Guwahati**. Alongside industry work, I teach and mentor professionals in machine learning, deep learning, NLP and Generative AI through professional and executive-education programmes, including programmes associated with MIT and The University of Texas at Austin.
+---
 
-I created **Unwrapping AI** to make complex data and AI concepts easier to understand through practical explanations, notebooks and projects. I believe the best way to learn AI is to build, test, question and improve real things.
+## The GenAI course — 10 modules, 150 lessons
 
-## Career at a glance
+One topic per repository, numbered in learning order. Each module has
+15 beginner-detailed lessons, build-along code, tests, exercises,
+interview questions and a cheat sheet.
+
+1. [Python and Backend](https://github.com/MeNitinsethi/course-01-python-backend)
+2. [How LLMs Work](https://github.com/MeNitinsethi/course-02-how-llms-work)
+3. [LLM APIs and Tool Calling](https://github.com/MeNitinsethi/course-03-llm-apis-tools)
+4. [Context, Memory and RAG](https://github.com/MeNitinsethi/course-04-context-memory-rag)
+5. [The Agent Loop](https://github.com/MeNitinsethi/course-05-agent-loop)
+6. [LangGraph](https://github.com/MeNitinsethi/course-06-langgraph)
+7. [Agentic Patterns](https://github.com/MeNitinsethi/course-07-agentic-patterns)
+8. [Multi-Agent Systems](https://github.com/MeNitinsethi/course-08-multi-agent)
+9. [MCP](https://github.com/MeNitinsethi/course-09-mcp)
+10. [Evals, Tracing and Guardrails](https://github.com/MeNitinsethi/course-10-evals-guardrails)
+
+Plus a production layer: [FastAPI Production](https://github.com/MeNitinsethi/fastapi-production) — architecture, JWT, Redis, Docker, CI/CD, observability.
+
+## The RAG series — 10 steps, no duplicates
+
+Built to sit beside the course without repeating it: each step links the
+core lessons it builds on, then teaches only what is genuinely new.
+
+[Python for RAG](https://github.com/MeNitinsethi/rag-01-python-backend-for-rag) ·
+[LLMs and Embeddings](https://github.com/MeNitinsethi/rag-02-llms-embeddings) ·
+[Document Parsing](https://github.com/MeNitinsethi/rag-03-document-parsing) ·
+[Chunking](https://github.com/MeNitinsethi/rag-04-chunking) ·
+[Vector Database](https://github.com/MeNitinsethi/rag-05-vector-database) ·
+[Search and Reranking](https://github.com/MeNitinsethi/rag-06-search-reranking) ·
+[Advanced RAG](https://github.com/MeNitinsethi/rag-07-advanced-rag) ·
+[Access Control](https://github.com/MeNitinsethi/rag-08-access-control) ·
+[Grounded Answers](https://github.com/MeNitinsethi/rag-09-grounded-answers) ·
+[RAG Evals and Tracing](https://github.com/MeNitinsethi/rag-10-rag-evals-tracing)
+
+Deep-dive notes: [rag-detailed-notes](https://github.com/MeNitinsethi/rag-detailed-notes)
+
+## Projects with real measured numbers
+
+Original code, synthetic data labelled honestly, tests in every repo,
+and a notebook with advanced visualisations in each one.
+
+- **[Credit Risk Model](https://github.com/MeNitinsethi/credit-risk-model)** — calibrated logistic regression vs gradient boosting, fairness slices, 11-chart EDA notebook
+- **[Payments Ledger API](https://github.com/MeNitinsethi/payments-ledger-api)** — double-entry ledger, idempotency, invariant-tested
+- **[AI Resume Analyzer](https://github.com/MeNitinsethi/ai-resume-analyzer)** — transparent 100-point scoring, no black box
+- **[AI Customer Support Agent](https://github.com/MeNitinsethi/ai-customer-support-agent)** — intent classification, FAQ retrieval, escalation guardrails
+- **[LLM Evaluation Harness](https://github.com/MeNitinsethi/llm-evaluation-harness)** — faithfulness, hallucination checks, regression gates
+
+## NASA data-science projects
+
+- [Kepler Light Curves](https://github.com/MeNitinsethi/nasa-kepler-light-curves) — find planets in starlight
+- [Mars Orbit Images](https://github.com/MeNitinsethi/nasa-mars-orbit-images) — terrain classification
+- [Jet Engine Sensors](https://github.com/MeNitinsethi/nasa-jet-engine-sensors) — remaining useful life
+- [Sun and Solar Activity](https://github.com/MeNitinsethi/nasa-sun-solar-activity) — flare forecasting
+
+---
+
+## Tools I work with
 
 <div align="center">
-  <img src="./cards/build.svg" width="24%" alt="Build — practical AI engineering"/>
-  <img src="./cards/research.svg" width="24%" alt="Research — applied experimentation"/>
-  <img src="./cards/learn.svg" width="24%" alt="Learn — Unwrapping AI"/>
-  <img src="./cards/mentor.svg" width="24%" alt="Mentor — 10+ years teaching and mentoring through Great Learning programmes"/>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![vLLM](https://img.shields.io/badge/vLLM-2b1055?style=for-the-badge&logoColor=white)
+![NVIDIA NIM](https://img.shields.io/badge/NVIDIA_NIM-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+
 </div>
 
-- **18 years** across AI, machine learning, data science and analytics
-- **McKinsey & Company** — Senior Solution Analyst; analytics and machine-learning consulting
-- **Rio Tinto** — Associate Manager, Analytics, ML & AI; predictive modelling, NLP, analytics leadership and MLOps
-- **AI leadership in Saudi Arabia** — enterprise AI transformation, decision support and analytics platforms
-- **10+ years** teaching and mentoring in AI/ML, deep learning, NLP and Generative AI
+**Platform and infrastructure:** GPU data-centre build, OpenStack,
+Terraform, GitOps, Triton, TensorRT-LLM, Prometheus, Grafana,
+OpenTelemetry — sovereign-cloud and PDPL-aware delivery.
 
-## What I work on
+---
 
-| Area | Focus |
-|---|---|
-| Artificial Intelligence | Enterprise AI strategy, applied AI, decision intelligence and AI transformation |
-| Machine Learning | Predictive modelling, supervised and unsupervised learning, segmentation and risk scoring |
-| Deep Learning & NLP | Neural networks, transformers, BERT, sentiment analysis and language applications |
-| Generative AI | LLMs/SLMs, fine-tuning, prompt engineering, RAG and AI applications |
-| Agentic AI | AI agents, orchestration, tool use, verification and workflow automation |
-| Data & Analytics | Data strategy, analytics engineering, forecasting, workforce analytics and executive dashboards |
-| MLOps & Engineering | Model lifecycle, deployment, monitoring, APIs and scalable data pipelines |
+## About
 
-## Selected work and experience
+- AI Manager leading People Analytics; previously Rio Tinto and McKinsey
+- DBA in AI candidate (SSBM Geneva) · PG Certificate in AI/ML (IIT Guwahati)
+- Taught university-linked programmes; 9,400+ learners and counting
+- Building **Unwrapping AI**: one clear lesson at a time, always with code you can run
 
-- **Enterprise AI and decision intelligence:** building AI-enabled platforms, predictive insights and recommendation layers to help decision-makers interpret complex signals.
-- **Healthcare analytics:** predictive clinical-risk modelling, cohort analytics, diagnostic insights and decision-support approaches across healthcare settings.
-- **Workforce analytics:** BERT-based employee sentiment analysis, predictive attrition and workforce-demand models.
-- **Industrial and financial analytics:** analytics transformation, automated reporting, operational insights, risk modelling and executive decision support.
-- **AI engineering:** practical work with Python, cloud data platforms, MLOps, LLM applications and agentic workflows.
-
-## Technology
+<details>
+<summary><b>GitHub activity</b> (optional — expand to view)</summary>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,git,github,docker,vscode&perline=9" alt="Technology stack"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/LLMs-Transformers-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/GenAI-RAG-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI_Agents-Orchestration-0891B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/MLOps-MLflow%20%7C%20Docker-0F766E?style=flat-square"/>
-<img src="https://img.shields.io/badge/Cloud-Azure%20%7C%20AWS%20%7C%20GCP-475569?style=flat-square"/>
+<img src="https://github-readme-stats.vercel.app/api?username=MeNitinsethi&show_icons=true&hide_border=true&bg_color=12082e&title_color=22d3ee&text_color=e2e8f0&icon_color=a78bfa" alt="GitHub stats" height="160"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MeNitinsethi&layout=compact&hide_border=true&bg_color=12082e&title_color=22d3ee&text_color=e2e8f0" alt="Top languages" height="160"/>
 
 </div>
 
-**Languages & data:** Python, R, SQL/T-SQL, VBA, Spark, Kafka, DuckDB  
-**AI/ML:** PyTorch, TensorFlow, scikit-learn, Hugging Face, LangChain, NLP, deep learning, LLM/SLM fine-tuning  
-**MLOps & deployment:** MLflow, Docker, Kubernetes, Airflow, FastAPI  
-**Cloud & platforms:** Azure Data Factory, Synapse, AWS SageMaker, Redshift, S3, GCP Vertex AI, BigQuery, Snowflake, Databricks  
-**Analytics & BI:** Power BI, Tableau, Looker Studio, Spotfire, D3  
-**Databases & automation:** SQL Server, PostgreSQL, MySQL, MongoDB, Teradata, Alteryx, Power Automate, n8n
-
-## Featured projects
-
-| Repository | Overview |
-|---|---|
-| [Zero to Transformer](https://github.com/MeNitinsethi/Zero-to-transformer) | A practical learning journey through transformer architectures |
-| [LLM](https://github.com/MeNitinsethi/LLM) | Hands-on large language model learning and experiments |
-| [RAG Techniques](https://github.com/MeNitinsethi/RAG_Techniques) | Retrieval-augmented generation concepts and implementations |
-| [GenAI Agents](https://github.com/MeNitinsethi/GenAI_Agents) | Agentic AI learning and experimentation |
-| [Computer Vision](https://github.com/MeNitinsethi/Computer-vision) | Computer vision notebooks and projects |
-| [Credit Card Fraud Detection](https://github.com/MeNitinsethi/Credit-Card-Fraud-Detection) | Applied machine learning for fraud detection |
-
-## Education & professional development
-
-- **Doctorate in Artificial Intelligence — pursuing**, Swiss School of Business and Management (SSBM), Geneva
-- **AI / Machine Learning Programme**, IIT Guwahati
-- **Bachelor of Arts**, Indira Gandhi National Open University (IGNOU)
-- Google Cloud Data Analytics Professional Certificate
-- Generative AI for Developers and Cloud Engineer learning paths — Google
-- SAFe Scrum Master — Scaled Agile
-
-## Teaching, mentoring & knowledge sharing
-
-For **10+ years**, I have been teaching and mentoring learners and working professionals in **Data Analytics, Data Visualisation, Python, Machine Learning, Artificial Intelligence, Deep Learning, Neural Networks and Generative AI**. I have worked with **Great Learning for around a decade**, supporting learners through structured learning journeys, practical assignments and applied projects.
-
-Through Great Learning programmes, I have mentored learners associated with universities and institutions including **MIT, The University of Texas at Austin, the University of Arizona, Walsh University and College, and Johns Hopkins University**, among others. These are mentoring engagements connected with educational programmes—not claims of employment by, or formal faculty appointments at, those universities.
-
-My approach is practical: explain the concept, work through the data, build the model, evaluate the result and understand how it can be used responsibly in a real setting.
-
-## Current areas of exploration
-
-- **LLM adaptation and fine-tuning:** experimenting with open and pre-trained language models, fine-tuning approaches, evaluation and task-specific adaptation.
-- **Dataset preparation and experimentation:** exploring datasets, cleaning and structuring data, preparing training/evaluation splits, and testing model behaviour.
-- **Generative AI applications:** working with LLMs/SLMs, retrieval-augmented generation (RAG), prompt design and practical AI applications.
-- **Workflow automation:** designing and building multi-step automations with **n8n**, connecting APIs, data sources, AI models and business processes.
-- **Agentic workflows:** experimenting with tool-using agents, orchestration, verification and human-in-the-loop patterns.
-- **Hands-on learning:** turning experiments into notebooks, demonstrations and learning material through **Unwrapping AI**.
-
-## GitHub activity
-
-<div align="center">
-  <img src="./cards/activity.svg" width="100%" alt="Live GitHub profile statistics"/>
-  <img src="./cards/contributions.svg" width="100%" alt="GitHub contribution activity"/>
-  <sub>Profile metrics and contribution cards are refreshed automatically by GitHub Actions.</sub>
-</div>
-
-## Connect
-
-I welcome conversations around enterprise AI, applied machine learning, Generative AI, data strategy, AI leadership, mentoring and practical learning.
+</details>
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/n-sethi/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-<a href="https://github.com/MeNitinsethi"><img src="https://img.shields.io/badge/Explore_my_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/></a>
+**Start with one notebook. Finish with a project you can explain.**
+
+[unwrappingai.in](https://unwrappingai.in) · [@unwrapping_ai](https://www.instagram.com/unwrapping_ai)
 
 </div>
